@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Cache Pot (Double-Potting) vs Direct Planting with a Drainage Hole — Moisture Flow Cross-Section</title>
+  <desc id="d1">Educational horticultural cross-section comparing a removable nursery pot inside a sealed decorative cache pot against direct planting in a container with a bottom drainage hole and saucer.</desc>
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1D6FA5"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F5F73"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#C4531A"/>
+    </marker>
+    <pattern id="soilPat" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#6E5239"/>
+      <circle cx="4" cy="4" r="1.2" fill="#8A6A4E"/>
+      <circle cx="12" cy="9" r="1.4" fill="#523B27"/>
+      <circle cx="7" cy="13" r="1.0" fill="#B69F87"/>
+      <circle cx="14" cy="3" r="0.9" fill="#9E8063"/>
+    </pattern>
+    <pattern id="stonePat" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#D5D0C5"/>
+      <circle cx="3" cy="3" r="0.9" fill="#BDB7AA"/>
+      <circle cx="9" cy="8" r="1.1" fill="#E6E2D9"/>
+      <circle cx="7" cy="2" r="0.7" fill="#ABA496"/>
+    </pattern>
+  </defs>
+
+  <!-- Clean white textbook background -->
+  <rect width="1200" height="700" fill="#FFFFFF"/>
+
+  <!-- Top Title Band -->
+  <rect x="0" y="0" width="1200" height="82" fill="#F6F5F0"/>
+  <line x1="0" y1="82" x2="1200" y2="82" stroke="#D7D3C8" stroke-width="1.5"/>
+  <text x="40" y="38" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1A1A1A">Container Moisture Management: Cache Pot vs. Drainage Hole</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#4B4A45">Horticultural cross-section showing air clearance, root-zone aeration, and excess water removal in indoor planters</text>
+
+  <!-- ==================== PANEL A (LEFT): CACHE POT ==================== -->
+  <rect x="30" y="102" width="555" height="516" rx="10" fill="#FAF9F6" stroke="#DCD8CE" stroke-width="1.5"/>
+  <rect x="30" y="102" width="555" height="42" rx="10" fill="#0F5F73"/>
+  <rect x="30" y="128" width="555" height="16" fill="#0F5F73"/>
+  <text x="50" y="129" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">A. Sealed Cache Pot + Removable Nursery Pot (Double-Potting)</text>
+
+  <!-- Lift-out arc arrow above pot -->
+  <path d="M 275 210 C 275 168, 355 162, 378 190" fill="none" stroke="#0F5F73" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arrTeal)"/>
+  <text x="386" y="176" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0F5F73">Lift inner pot to water</text>
+  <text x="386" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3D4C51">at sink; drain fully before</text>
+  <text x="386" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3D4C51">returning to outer vessel</text>
+
+  <!-- Plant foliage (Panel A) -->
+  <g transform="translate(260, 295)">
+    <path d="M -8 0 C -18 -38, -68 -56, -86 -20 C -58 -16, -28 -8, -8 0 Z" fill="#4E8B57" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M -2 -2 C -12 -52, -38 -94, -10 -106 C 6 -82, 4 -40, -2 -2 Z" fill="#3E7A47" stroke="#27522E" stroke-width="1.5"/>
+    <path d="M 4 -2 C 18 -46, 56 -82, 82 -58 C 60 -34, 28 -16, 4 -2 Z" fill="#5A9A63" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M -4 -2 C -42 -26, -88 -8, -94 34 C -74 16, -34 10, -4 -2 Z" fill="#6AA872" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M 8 -2 C 36 -18, 86 -6, 98 30 C 76 14, 42 8, 8 -2 Z" fill="#4E8B57" stroke="#2F5E37" stroke-width="1.5"/>
+  </g>
+
+  <!-- Outer solid cache pot cross-section (thick cast-stone walls, NO hole) -->
+  <!-- Outer boundary: top x=142..378 y=300, base x=166..354 y=532 -->
+  <!-- Inner cavity: top x=168..352 y=300, inner floor y=506 -->
+  <path d="M 142 300 L 166 532 L 354 532 L 378 300 L 352 300 L 332 504 L 188 504 L 168 300 Z"
+        fill="url(#stonePat)" stroke="#55524C" stroke-width="2"/>
+  <!-- Interior air-gap background -->
+  <path d="M 168 300 L 188 504 L 332 504 L 352 300 Z" fill="#EDF5F8"/>
+
+  <!-- Small pebble/riser spacer at bottom of cache pot -->
+  <ellipse cx="215" cy="495" rx="16" ry="8" fill="#B5AFA2" stroke="#6E6A61" stroke-width="1.2"/>
+  <ellipse cx="260" cy="495" rx="18" ry="8" fill="#A9A396" stroke="#6E6A61" stroke-width="1.2"/>
+  <ellipse cx="305" cy="495" rx="16" ry="8" fill="#B5AFA2" stroke="#6E6A61" stroke-width="1.2"/>
+  <!-- Thin dry/stray moisture clearance line below spacer -->
+  <rect x="189" y="499" width="142" height="5" fill="#CBE4F5" opacity="0.7"/>
+
+  <!-- Removable inner plastic nursery pot (tapered, sits on riser, with 5mm+ air gap on both sides) -->
+  <!-- Outer rim x=184..336 y=296, base x=202..318 y=486 -->
+  <path d="M 184 296 L 202 486 L 318 486 L 336 296 Z" fill="url(#soilPat)" stroke="#2E363B" stroke-width="2.5"/>
+  <!-- Inner pot lip -->
+  <rect x="180" y="292" width="160" height="8" rx="2" fill="#3B454B" stroke="#22282B" stroke-width="1.2"/>
+  <!-- Drainage holes cut into inner nursery pot base -->
+  <rect x="218" y="483" width="12" height="6" fill="#EDF5F8"/>
+  <rect x="254" y="483" width="12" height="6" fill="#EDF5F8"/>
+  <rect x="290" y="483" width="12" height="6" fill="#EDF5F8"/>
+
+  <!-- Root network inside potting mix (Panel A) -->
+  <g stroke="#EDE0C8" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M 260 298 C 258 334, 240 362, 224 398"/>
+    <path d="M 258 320 C 244 338, 226 350, 212 365"/>
+    <path d="M 260 298 C 266 340, 286 368, 300 404"/>
+    <path d="M 268 336 C 280 348, 294 358, 306 370"/>
+    <path d="M 260 326 C 256 368, 264 405, 258 438"/>
+    <path d="M 244 366 C 240 390, 236 414, 240 434"/>
+    <path d="M 278 370 C 284 396, 286 420, 278 442"/>
+  </g>
+  <!-- Small aerated pore dots in root zone -->
+  <g fill="#D7EEF7" opacity="0.85">
+    <circle cx="222" cy="336" r="2.2"/><circle cx="294" cy="332" r="2.2"/>
+    <circle cx="236" cy="444" r="2.2"/><circle cx="282" cy="454" r="2.2"/>
+    <circle cx="218" cy="418" r="2.0"/><circle cx="298" cy="422" r="2.0"/>
+  </g>
+
+  <!-- Callouts for Panel A -->
+  <!-- Air gap pointer -->
+  <line x1="176" y1="336" x2="132" y2="336" stroke="#0F5F73" stroke-width="1.5"/>
+  <circle cx="176" cy="336" r="3" fill="#0F5F73"/>
+  <text x="42" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F5F73">Rim air gap</text>
+  <text x="42" y="346" font-family="Arial, Helvetica, sans-serif" font-size="11.2" fill="#3A3A38">&#8805; 5 mm gap</text>
+  <text x="42" y="361" font-family="Arial, Helvetica, sans-serif" font-size="11.2" fill="#3A3A38">for easy lift</text>
+
+  <!-- Inner pot & roots pointer -->
+  <line x1="330" y1="364" x2="404" y2="364" stroke="#2E363B" stroke-width="1.5"/>
+  <circle cx="330" cy="364" r="3" fill="#2E363B"/>
+  <text x="410" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2426">Inner nursery pot</text>
+  <text x="410" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">Aerated root zone</text>
+  <text x="410" y="387" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">with bottom holes</text>
+
+  <!-- Outer wall pointer -->
+  <line x1="154" y1="448" x2="105" y2="448" stroke="#55524C" stroke-width="1.5"/>
+  <circle cx="154" cy="448" r="3" fill="#55524C"/>
+  <text x="44" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#3D3B36">Solid outer</text>
+  <text x="44" y="455" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#3D3B36">cache pot</text>
+  <text x="44" y="470" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">Protects shelves</text>
+  <text x="44" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">from water rings</text>
+
+  <!-- Riser & dry base pointer -->
+  <line x1="316" y1="494" x2="404" y2="494" stroke="#1D6FA5" stroke-width="1.5"/>
+  <circle cx="316" cy="494" r="3" fill="#1D6FA5"/>
+  <text x="410" y="484" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1D6FA5">Riser / gravel pad</text>
+  <text x="410" y="500" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">Keeps pot base out</text>
+  <text x="410" y="515" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">of stray drips</text>
+
+  <!-- Bottom note Panel A -->
+  <rect x="46" y="548" width="523" height="58" rx="6" fill="#EBF4F7" stroke="#BDD6DF" stroke-width="1.2"/>
+  <text x="58" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F5F73">Key Rule for Sealed Cache Pots:</text>
+  <text x="58" y="584" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2A3438">Never leave standing water pooled inside the outer pot; tip out any stray drips</text>
+  <text x="58" y="599" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2A3438">so the inner nursery pot sits dry and roots remain oxygenated.</text>
+
+
+  <!-- ==================== PANEL B (RIGHT): DRAINAGE HOLE ==================== -->
+  <rect x="615" y="102" width="555" height="516" rx="10" fill="#FAF9F6" stroke="#DCD8CE" stroke-width="1.5"/>
+  <rect x="615" y="102" width="555" height="42" rx="10" fill="#2A3A40"/>
+  <rect x="615" y="128" width="555" height="16" fill="#2A3A40"/>
+  <text x="635" y="129" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">B. Direct Planting in a Planter with a Bottom Drainage Hole</text>
+
+  <!-- Watering stream arrows from top -->
+  <g stroke="#1D6FA5" stroke-width="2.2" fill="none">
+    <line x1="806" y1="168" x2="806" y2="218" marker-end="url(#arrBlue)"/>
+    <line x1="914" y1="168" x2="914" y2="218" marker-end="url(#arrBlue)"/>
+  </g>
+  <text x="976" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1D6FA5">Water percolates</text>
+  <text x="976" y="198" font-family="Arial, Helvetica, sans-serif" font-size="11.3" fill="#3A474F">through potting mix,</text>
+  <text x="976" y="213" font-family="Arial, Helvetica, sans-serif" font-size="11.3" fill="#3A474F">flushing excess salts</text>
+
+  <!-- Plant foliage (Panel B) -->
+  <g transform="translate(860, 295)">
+    <path d="M -8 0 C -18 -38, -68 -56, -86 -20 C -58 -16, -28 -8, -8 0 Z" fill="#4E8B57" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M -2 -2 C -12 -52, -38 -94, -10 -106 C 6 -82, 4 -40, -2 -2 Z" fill="#3E7A47" stroke="#27522E" stroke-width="1.5"/>
+    <path d="M 4 -2 C 18 -46, 56 -82, 82 -58 C 60 -34, 28 -16, 4 -2 Z" fill="#5A9A63" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M -4 -2 C -42 -26, -88 -8, -94 34 C -74 16, -34 10, -4 -2 Z" fill="#6AA872" stroke="#2F5E37" stroke-width="1.5"/>
+    <path d="M 8 -2 C 36 -18, 86 -6, 98 30 C 76 14, 42 8, 8 -2 Z" fill="#4E8B57" stroke="#2F5E37" stroke-width="1.5"/>
+  </g>
+
+  <!-- Drip Saucer underneath pot -->
+  <path d="M 738 498 L 758 532 L 962 532 L 982 498 L 964 498 L 950 520 L 770 520 L 756 498 Z"
+        fill="#C9C3B7" stroke="#55524C" stroke-width="1.8"/>
+  <!-- Collected runoff water inside saucer -->
+  <path d="M 761 507 L 959 507 L 950 520 L 770 520 Z" fill="#5CA8DC" opacity="0.72"/>
+
+  <!-- Direct-planted soil fill inside pot -->
+  <path d="M 766 298 L 788 490 L 932 490 L 954 298 Z" fill="url(#soilPat)"/>
+
+  <!-- Outer pot walls WITH central drainage hole at base (x=844..876 open) -->
+  <!-- Left wall + left base -->
+  <path d="M 744 296 L 768 512 L 844 512 L 844 488 L 788 488 L 768 296 Z"
+        fill="url(#stonePat)" stroke="#55524C" stroke-width="2"/>
+  <!-- Right wall + right base -->
+  <path d="M 976 296 L 952 512 L 876 512 L 876 488 L 932 488 L 952 296 Z"
+        fill="url(#stonePat)" stroke="#55524C" stroke-width="2"/>
+
+  <!-- Mesh screen over drainage hole (prevents soil washout) -->
+  <line x1="840" y1="487" x2="880" y2="487" stroke="#2E363B" stroke-width="3" stroke-dasharray="4,2"/>
+
+  <!-- Root network inside potting mix (Panel B) -->
+  <g stroke="#EDE0C8" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M 860 298 C 858 336, 836 368, 816 408"/>
+    <path d="M 858 322 C 842 342, 822 356, 804 374"/>
+    <path d="M 860 298 C 868 340, 892 372, 912 414"/>
+    <path d="M 870 338 C 884 352, 902 364, 918 378"/>
+    <path d="M 860 328 C 856 374, 864 414, 858 450"/>
+    <path d="M 840 374 C 834 402, 832 426, 836 448"/>
+    <path d="M 882 376 C 888 404, 888 428, 880 452"/>
+  </g>
+
+  <!-- Percolation water arrows inside soil exiting drainage hole -->
+  <g stroke="#5CA8DC" stroke-width="2.2" fill="none" stroke-dasharray="5,3">
+    <path d="M 812 360 C 818 416, 838 452, 854 484"/>
+    <path d="M 908 360 C 902 416, 882 452, 866 484"/>
+  </g>
+  <!-- Clear downward drainage arrow through hole into saucer -->
+  <line x1="860" y1="464" x2="860" y2="514" stroke="#1D6FA5" stroke-width="3" marker-end="url(#arrBlue)"/>
+
+  <!-- Callouts for Panel B -->
+  <!-- Direct soil & roots -->
+  <line x1="782" y1="364" x2="718" y2="364" stroke="#55524C" stroke-width="1.5"/>
+  <circle cx="782" cy="364" r="3" fill="#55524C"/>
+  <text x="630" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#2A2A28">Direct potting</text>
+  <text x="630" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">Free-draining</text>
+  <text x="630" y="387" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">mix + root zone</text>
+
+  <!-- Mesh screen + hole pointer -->
+  <line x1="880" y1="487" x2="995" y2="452" stroke="#1D6FA5" stroke-width="1.5"/>
+  <circle cx="880" cy="487" r="3" fill="#1D6FA5"/>
+  <text x="1001" y="444" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1D6FA5">Drainage hole</text>
+  <text x="1001" y="459" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">+ fine mesh screen</text>
+  <text x="1001" y="474" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">retains compost</text>
+
+  <!-- Saucer runoff pointer -->
+  <line x1="972" y1="514" x2="995" y2="514" stroke="#C4531A" stroke-width="1.5"/>
+  <circle cx="972" cy="514" r="3" fill="#C4531A"/>
+  <text x="1001" y="509" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#C4531A">Drip saucer</text>
+  <text x="1001" y="524" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">Empty excess</text>
+  <text x="1001" y="539" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A3A38">after 15 mins</text>
+
+  <!-- Bottom note Panel B -->
+  <rect x="631" y="548" width="523" height="58" rx="6" fill="#FDF3EC" stroke="#E8C2A8" stroke-width="1.2"/>
+  <text x="643" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#B44110">Why Empty the Drip Saucer Promptly?</text>
+  <text x="643" y="584" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A2D26">Water left in the saucer wicks back upward through the drainage hole,</text>
+  <text x="643" y="599" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#3A2D26">displacing soil oxygen and leading to root hypoxia and root rot.</text>
+
+  <!-- Bottom Educational Legend Strip -->
+  <rect x="30" y="632" width="1140" height="48" rx="6" fill="#F6F5F0" stroke="#DCD8CE" stroke-width="1.2"/>
+  <rect x="52" y="647" width="22" height="16" fill="url(#soilPat)" stroke="#523B27" stroke-width="1"/>
+  <text x="82" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#2A2A28">Aerated potting mix</text>
+
+  <rect x="234" y="647" width="22" height="16" fill="url(#stonePat)" stroke="#55524C" stroke-width="1"/>
+  <text x="264" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#2A2A28">Decorative planter wall</text>
+
+  <rect x="434" y="647" width="22" height="16" fill="#EDF5F8" stroke="#0F5F73" stroke-width="1"/>
+  <text x="464" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#2A2A28">Dry air clearance</text>
+
+  <line x1="600" y1="655" x2="632" y2="655" stroke="#1D6FA5" stroke-width="2.6" marker-end="url(#arrBlue)"/>
+  <text x="642" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#2A2A28">Excess water drainage</text>
+
+  <path d="M 808 655 C 818 648, 826 662, 836 655" fill="none" stroke="#C4A97E" stroke-width="2.5"/>
+  <text x="846" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#2A2A28">Healthy oxygenated roots</text>
+
+  <text x="1152" y="660" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#68665E">CC BY-SA 4.0</text>
+</svg>

@@ -1,0 +1,217 @@
+{
+  "dataset_title": "Cast-Stone Garden Ornament Stain Removal Guide (13 Common Marks)",
+  "version": "2026.12.13",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "creator": {
+    "name": "Ripleys Nest",
+    "location": "Lake District, Cumbria, UK",
+    "url": "https://ripleysnest.com"
+  },
+  "documentation_url": "https://ripleysnest.com/pages/how-to-clean-cast-stone-garden-ornaments",
+  "total_marks": 13,
+  "sources": {
+    "1": {
+      "title": "Historic England: cleaning guidance for stone, brick and concrete",
+      "url": "https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf"
+    },
+    "2": {
+      "title": "RHS: Algae, lichens, liverworts and moss on hard surfaces",
+      "url": "https://www.rhs.org.uk/biodiversity/algae-lichens-liverworts-moss-hard-surfaces"
+    },
+    "3": {
+      "title": "Marshalls cast stone data sheet CSTB8: cleaning, protecting and repair",
+      "url": "https://media.marshalls.co.uk/image/upload/v1612171927/Cleaning_-Protecting-and-Repairwork-CSTB8.pdf"
+    },
+    "4": {
+      "title": "RHS: Growing plants in containers",
+      "url": "https://www.rhs.org.uk/container-gardening/growing-plants-in-containers"
+    },
+    "5": {
+      "title": "Natural Stone Institute: removing stains from stone, and how to make a poultice",
+      "url": "https://www.naturalstoneinstitute.org/consumers/stains/"
+    },
+    "6": {
+      "title": "Prosoco: guide to common masonry stains",
+      "url": "https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf"
+    },
+    "7": {
+      "title": "Cliveden Conservation: maintaining sculpture and decorative stonework",
+      "url": "https://clivedenconservation.com/maintaining-sculpture-and-decorative-stonework/"
+    },
+    "8": {
+      "title": "Ripleys Nest: the care line on each of our garden ornaments",
+      "url": "https://ripleysnest.com/collections/garden-collection"
+    }
+  },
+  "records": [
+    {
+      "id": 1,
+      "mark_type": "Green algae",
+      "category": "growth",
+      "visual_appearance": "Green film or powder, worst in shade and damp.",
+      "try_first_gentle_method": "Water and a soft bristle or nylon brush.",
+      "if_it_stays_next_step": "Move the piece somewhere it dries faster: growth returns while the spot stays damp. Bare stone: still there? 30 ml household hydrogen peroxide in 1 litre of water (about ½ cup per US gallon), brushed on, then rinsed. Painted pieces: water and a soft damp cloth only; no harsh chemicals.",
+      "never_use_on_cast_stone": "Wire brushes, bleach.",
+      "citation_numbers": "2; 1; 5; 8",
+      "source_titles": "RHS: Algae, lichens, liverworts and moss on hard surfaces | Historic England: cleaning guidance for stone, brick and concrete | Natural Stone Institute: removing stains from stone, and how to make a poultice | Ripleys Nest: the care line on each of our garden ornaments",
+      "source_urls": "https://www.rhs.org.uk/biodiversity/algae-lichens-liverworts-moss-hard-surfaces | https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf | https://www.naturalstoneinstitute.org/consumers/stains/ | https://ripleysnest.com/collections/garden-collection",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 2,
+      "mark_type": "Moss",
+      "category": "growth",
+      "visual_appearance": "Soft green cushions in hollows, joints and on flat tops.",
+      "try_first_gentle_method": "Lift loose moss by hand.",
+      "if_it_stays_next_step": "Reduce damp around the base.",
+      "never_use_on_cast_stone": "Abrasive pads.",
+      "citation_numbers": "",
+      "source_titles": "",
+      "source_urls": "",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 3,
+      "mark_type": "Lichen",
+      "category": "growth",
+      "visual_appearance": "Flat crusts, grey, yellow, orange or black, that grip the surface.",
+      "try_first_gentle_method": "Leave it: the RHS says these growths do not damage the surfaces they grow on.",
+      "if_it_stays_next_step": "Lift only loose growth with a wooden spatula, then water and a soft brush.",
+      "never_use_on_cast_stone": "Scraping with metal.",
+      "citation_numbers": "6; 2",
+      "source_titles": "Prosoco: guide to common masonry stains | RHS: Algae, lichens, liverworts and moss on hard surfaces",
+      "source_urls": "https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf | https://www.rhs.org.uk/biodiversity/algae-lichens-liverworts-moss-hard-surfaces",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 4,
+      "mark_type": "Black spots and mildew",
+      "category": "growth",
+      "visual_appearance": "Black or grey speckles in damp, shaded places.",
+      "try_first_gentle_method": "Water and a soft brush.",
+      "if_it_stays_next_step": "A poultice made with dilute ammonia or hydrogen peroxide (see the poultice steps below). Painted pieces: soft damp cloth only.",
+      "never_use_on_cast_stone": "Ammonia mixed with bleach: together they make a toxic gas.",
+      "citation_numbers": "5; 1; 8",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice | Historic England: cleaning guidance for stone, brick and concrete | Ripleys Nest: the care line on each of our garden ornaments",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/ | https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf | https://ripleysnest.com/collections/garden-collection",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 5,
+      "mark_type": "Bird droppings",
+      "category": "mark",
+      "visual_appearance": "White splash; can leave a pinkish-brown mark behind.",
+      "try_first_gentle_method": "Soak, then lift gently. Do it soon: droppings are corrosive to stone.",
+      "if_it_stays_next_step": "Repeat the soak. Outdoors, the mark left behind fades in sun and rain once the dropping is gone.",
+      "never_use_on_cast_stone": "Scrubbing it dry.",
+      "citation_numbers": "5; 7",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice | Cliveden Conservation: maintaining sculpture and decorative stonework",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/ | https://clivedenconservation.com/maintaining-sculpture-and-decorative-stonework/",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 6,
+      "mark_type": "Leaf and tannin stains",
+      "category": "mark",
+      "visual_appearance": "Brown or pinkish-brown leaf shapes where wet leaves lay.",
+      "try_first_gentle_method": "Clear leaves promptly; water and a soft cloth.",
+      "if_it_stays_next_step": "Accept a faint mark; it weathers. Natural stone: a stubborn mark lifts with a poultice of powder and 12% hydrogen peroxide.",
+      "never_use_on_cast_stone": "Bleach and acids.",
+      "citation_numbers": "5",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 7,
+      "mark_type": "Rust",
+      "category": "mark",
+      "visual_appearance": "Orange to brown, shaped like the nail, bolt, pot or metal chair that made it.",
+      "try_first_gentle_method": "Take away the iron that is causing it.",
+      "if_it_stays_next_step": "A poultice of diatomaceous earth and a shop rust remover. Deep rust may never fully lift, and can show again as the stone dries. Painted pieces: soft damp cloth only; rust removers are harsh chemicals.",
+      "never_use_on_cast_stone": "Wire brushes and metal scrapers.",
+      "citation_numbers": "5; 6; 8",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice | Prosoco: guide to common masonry stains | Ripleys Nest: the care line on each of our garden ornaments",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/ | https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf | https://ripleysnest.com/collections/garden-collection",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 8,
+      "mark_type": "Copper and bronze green",
+      "category": "mark",
+      "visual_appearance": "Green, blue-green or muddy brown, below copper, brass or bronze.",
+      "try_first_gentle_method": "Stop the drip: move the metal, or seal it so it stops weathering.",
+      "if_it_stays_next_step": "A poultice of powder and household ammonia, repeated. Hard to shift: a conservator can help. Painted pieces: soft damp cloth only.",
+      "never_use_on_cast_stone": "Adding bleach to an ammonia poultice.",
+      "citation_numbers": "5; 6; 1; 8",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice | Prosoco: guide to common masonry stains | Historic England: cleaning guidance for stone, brick and concrete | Ripleys Nest: the care line on each of our garden ornaments",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/ | https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf | https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf | https://ripleysnest.com/collections/garden-collection",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 9,
+      "mark_type": "White bloom (efflorescence)",
+      "category": "deposit",
+      "visual_appearance": "Loose white powder that vanishes when wet and comes back as it dries.",
+      "try_first_gentle_method": "Let it dry and brush off the loose powder.",
+      "if_it_stays_next_step": "If it keeps coming back, the piece is staying wet: move it somewhere it dries.",
+      "never_use_on_cast_stone": "Washing it with water (it only hides for a while); acid descalers.",
+      "citation_numbers": "6; 5",
+      "source_titles": "Prosoco: guide to common masonry stains | Natural Stone Institute: removing stains from stone, and how to make a poultice",
+      "source_urls": "https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf | https://www.naturalstoneinstitute.org/consumers/stains/",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 10,
+      "mark_type": "Hard white crust and drip lines",
+      "category": "deposit",
+      "visual_appearance": "Hard white or grey crust or runs that stay when wet: hard water or lime.",
+      "try_first_gentle_method": "Turn sprinklers away from the piece.",
+      "if_it_stays_next_step": "Lift what you can with a wooden scraper.",
+      "never_use_on_cast_stone": "Vinegar and acid descalers.",
+      "citation_numbers": "6",
+      "source_titles": "Prosoco: guide to common masonry stains",
+      "source_urls": "https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 11,
+      "mark_type": "Soot and black crust",
+      "category": "deposit",
+      "visual_appearance": "Dark grey to black film, heaviest in carved hollows the rain misses.",
+      "try_first_gentle_method": "A soft dry brush on the loose soot first.",
+      "if_it_stays_next_step": "Soften it with a fine water mist, sprayed on and off over hours. Limestone & marble: conservators dissolve black crust with an alkali poultice left up to 24 hours; a job for an expert.",
+      "never_use_on_cast_stone": "Pressure washers.",
+      "citation_numbers": "6; 1",
+      "source_titles": "Prosoco: guide to common masonry stains | Historic England: cleaning guidance for stone, brick and concrete",
+      "source_urls": "https://prosoco.com/app/uploads/2018/11/guide-to-common-masonry-stains-pamphlet.pdf | https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 12,
+      "mark_type": "Oil and grease",
+      "category": "mark",
+      "visual_appearance": "A dark, wet-looking patch that does not dry out.",
+      "try_first_gentle_method": "Household detergent in water, worked in gently.",
+      "if_it_stays_next_step": "A poultice of baking soda and water, or of powder and white spirit. Painted pieces: detergent and a soft cloth only; white spirit can lift paint.",
+      "never_use_on_cast_stone": "Scrubbing hard, which spreads it.",
+      "citation_numbers": "5; 8",
+      "source_titles": "Natural Stone Institute: removing stains from stone, and how to make a poultice | Ripleys Nest: the care line on each of our garden ornaments",
+      "source_urls": "https://www.naturalstoneinstitute.org/consumers/stains/ | https://ripleysnest.com/collections/garden-collection",
+      "last_verified": "2026-12-13"
+    },
+    {
+      "id": 13,
+      "mark_type": "Paint splashes, marker and graffiti",
+      "category": "mark",
+      "visual_appearance": "Spray paint, pen or drips. Rough, porous stone holds it harder than smooth.",
+      "try_first_gentle_method": "Lift what you can with a wooden or plastic scraper.",
+      "if_it_stays_next_step": "A shop paint stripper, rinsed off well. It can etch the surface. Painted pieces: a stripper takes the painted finish off with it.",
+      "never_use_on_cast_stone": "Acids or a flame.",
+      "citation_numbers": "1; 5",
+      "source_titles": "Historic England: cleaning guidance for stone, brick and concrete | Natural Stone Institute: removing stains from stone, and how to make a poultice",
+      "source_urls": "https://d3hgrlq6yacptf.cloudfront.net/6154babbee922/content/pages/documents/war-memorials-cleaning-historic-england-guidance.pdf | https://www.naturalstoneinstitute.org/consumers/stains/",
+      "last_verified": "2026-12-13"
+    }
+  ]
+}
