@@ -25,3 +25,19 @@ Each entry documents gentle first-step care, escalation options for bare versus 
 ## Suggested Citation
 
 > Ripleys Nest (2026). *13-Mark Cast-Stone Garden Ornament Stain Removal Guide & Dataset* [Dataset]. Lake District, Cumbria, UK. https://ripleysnest.com/pages/how-to-clean-cast-stone-garden-ornaments (CC BY 4.0).
+
+## Open-Data Archive and Citation
+
+- Canonical guide: https://ripleysnest.com/pages/how-to-clean-cast-stone-garden-ornaments
+- Wikimedia Commons CC BY 4.0 diagram: https://commons.wikimedia.org/wiki/File:Freeze-thaw_capillary_cracking_cast_stone.svg
+- Cast-stone winter frost care guide: https://ripleysnest.com/pages/cast-stone-winter-care
+- Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (last verified 25 December 2026)
+
+```bibtex
+@misc{ripleysnest_cast_stone_stains_2026,
+  author = {{Ripleys Nest}},
+  title = {13-Mark Cast-Stone Garden Ornament Stain Removal Guide and Dataset},
+  year = {2026},
+  url = {https://ripleysnest.com/pages/how-to-clean-cast-stone-garden-ornaments}
+}
+```
